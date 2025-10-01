@@ -1,0 +1,16 @@
+C:\Users\user\Documents\УП\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\user\Documents\УП\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\user\Documents\УП\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\user\Documents\УП\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\УП\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\user\Documents\УП\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\user\Documents\УП\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\user\Documents\УП\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\user\Documents\УП\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\user\Documents\УП\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe.config
+C:\Users\user\Documents\УП\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\PartnerManagementSystem.MainForm.resources
+C:\Users\user\Documents\УП\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\PartnerManagementSystem.SalesHistoryForm.resources
+C:\Users\user\Documents\УП\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Resources\logo.png
+C:\Users\user\Documents\УП\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\PartnerManagementSystem.MaterialsCalculatorForm.resources
+C:\Users\user\Documents\УП\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\PartnerManagementSystem.PartnerEditForm.resources
+C:\Users\user\Documents\УП\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\PartnerManagementSystem.LoginForm.resources
